@@ -33,3 +33,6 @@ Frameworks
 - Java: Springboot
 - Javascript/Typescript: React, Next.js, Svelte, Sveltekit, 
 - Python: Tensorflow, PyTorch, Flask, FastAPI
+
+# AI
+- Agents: Pi, Claude Code, Codex
