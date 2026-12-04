@@ -16,6 +16,7 @@ Affiliations
 |[http-server](https://github.com/ahzzano/http-server)|Basic HTTP server implementation in Rust|Rust, tokio|
 |[Memory Allocator](https://github.com/ahzzano/memory-allocator) | Basic memory allocator implementation in Rust|Rust|
 |[Url Shortener](https://github.com/ahzzano/url-shortener) | URL Shortener program written in Go. Used Redis and Docker for this as well |Go|
+|[mini-redis](https://github.com/ahzzano/mini-redis)| A Redis implementation written in Java. | Java, Springboot |
 |[AD Cleanser](https://github.com/ahzzano/ad-cleanser)| DNS Ad blocker | Go|
 
 ## Academic
